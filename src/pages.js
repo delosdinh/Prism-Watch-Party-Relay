@@ -43,7 +43,7 @@ export function invitePage(origin, code) {
 <p>Watch together, each on your own TV with Prism TV. Play, pause and skipping stay in step.</p>
 <div class="code">${splitCode(code)}</div>
 <ol>
-  <li>On your TV, open Prism TV and hold Back on the top bar for the Control Centre.</li>
+  <li>On your TV, open Prism TV, go up to the top bar and press Back for the Control Centre.</li>
   <li>Choose <b>Watch Party</b>, then <b>Join</b>, and type the six letters above.</li>
 </ol>
 <button id="share">Share this invitation</button>

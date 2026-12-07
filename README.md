@@ -26,6 +26,9 @@ account. No card is asked for.
 4. Cloudflare shows your relay's address. It looks like `prism-watch-party.YOUR-NAME.workers.dev`. Open it in
    a browser: a page saying "Watch Party relay" means it works.
 
+If Cloudflare shows "No URLs enabled" instead of an address, open the Worker's **Settings**, then **Domains &
+Routes**, and enable **workers.dev**.
+
 ## Tell Prism TV
 
 On your TV: Settings, Accounts, **Watch Party relay**, and enter the address. Easier: open Prism TV's phone app
